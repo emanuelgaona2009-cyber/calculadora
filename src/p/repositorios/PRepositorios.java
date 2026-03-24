@@ -19,8 +19,9 @@ public class PRepositorios {
         Scanner entrada = new Scanner (System.in);
         
         System.out.println("Ingresa la letra correspondiente para cada operación: ");
-        System.out.println("s -> Suma");
-        System.out.println("r -> Resta");
+        System.out.println("    s -> Suma");
+        System.out.println("    r -> Resta");
+        System.out.println("    c -> Cerrar");
         
         String letra = entrada.next();
         String operacion = letra.toLowerCase();
